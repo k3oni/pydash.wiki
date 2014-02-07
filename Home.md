@@ -1,1 +1,1 @@
-Welcome to the pydash wiki!
+Welcome to the pyDash wiki!
