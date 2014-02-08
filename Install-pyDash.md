@@ -80,4 +80,10 @@ Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
          ErrorLog logs/pydash-error_log
      </VirtualHost> 
 
-Start the webserver
+Start the webserver:
+
+**Centos & Fedora**
+
+     service httpd start
+
+**Debian & Ubuntu**
