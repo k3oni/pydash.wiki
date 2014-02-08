@@ -55,7 +55,7 @@ Enter the user information, to create your login user:
 
 # 3. Setup Apache
 
-Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
+Add the config `pydash.conf` file under `/etc/httpd/conf.d/` for Centos & Fedora and `/etc/apache2/conf.d` for Ubuntu & Debian:
 
      WSGISocketPrefix run/wsgi
        <VirtualHost *:80>
