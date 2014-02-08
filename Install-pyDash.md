@@ -87,3 +87,5 @@ Start the webserver:
      service httpd start
 
 **Debian & Ubuntu**
+
+     service apache2 start
