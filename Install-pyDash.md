@@ -31,7 +31,7 @@ Run:
 
 Run:
 
-`sudo apt-get install git python-pip apache2`
+`sudo apt-get install git python-pip apache2 libapache2-mod-wsgi`
 
 # 2. Setup
 
@@ -76,8 +76,8 @@ Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
              </Files>
          </Directory>
 
-         CustomLog logs/pydash-access_log common
-         ErrorLog logs/pydash-error_log
+         #CustomLog logs/pydash-access_log common
+         #ErrorLog logs/pydash-error_log
      </VirtualHost> 
 
 Start the webserver:
