@@ -39,7 +39,8 @@ Run:
 
      cd /var/www
      git clone https://github.com/k3oni/pydash
-     chown -R apache.apache pydash
+     chown -R apache.apache pydash   - For Centos & Fedora
+     chown -R www-data.www-data pydash   - For Ubuntu & Debian
      cd pydash
      sudo pip install -r requirements.txt
      ./manage.py syncdb
