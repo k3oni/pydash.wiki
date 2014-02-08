@@ -37,7 +37,7 @@ Run:
 
 Run:
 
-     cd /var/www/html
+     cd /var/www
      git clone https://github.com/k3oni/pydash
      chown -R apache.apache pydash
      cd pydash
