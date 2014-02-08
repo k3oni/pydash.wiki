@@ -31,7 +31,7 @@ Run:
 
 Run:
 
-`sudo apt-get install git python-pip apache`
+`sudo apt-get install git python-pip apache2`
 
 # 2. Setup
 
