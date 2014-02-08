@@ -55,7 +55,8 @@ Enter the user information, to create your login user:
 
 # 3. Setup Apache
 
-Add the config `pydash.conf` file under `/etc/httpd/conf.d/` for Centos & Fedora and `/etc/apache2/conf.d` for Ubuntu & Debian:
+### Centos & Fedora
+Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
 
      WSGISocketPrefix run/wsgi
        <VirtualHost *:80>
@@ -82,10 +83,34 @@ Add the config `pydash.conf` file under `/etc/httpd/conf.d/` for Centos & Fedora
 
 Start the webserver:
 
-**Centos & Fedora**
-
      service httpd start
 
-**Debian & Ubuntu**
+### Debian & Ubuntu
+Add the config `pydash.conf` file under `/etc/apache2/conf.d`:
+
+     WSGISocketPrefix /var/run/apache2/wsgi
+       <VirtualHost *:80>
+         ServerAdmin webmaster@dummy-host.example.com
+         ServerName dummy-host.example.com
+
+         WSGIDaemonProcess pydash display-name=%{GROUP} python-path=/var/www/pydash
+         WSGIProcessGroup pydash
+         WSGIScriptAlias / /var/www/pydash/pydash/wsgi.py
+
+         Alias /static /var/www/pydash/static/
+         Alias /media /var/www/pydash/media/
+
+         <Directory /var/www/pydash/pydash>
+             <Files wsgi.py>
+                 Order deny,allow
+                 Allow from all
+             </Files>
+         </Directory>
+
+         #CustomLog logs/pydash-access_log common
+         #ErrorLog logs/pydash-error_log
+     </VirtualHost> 
+
+Start the webserver
 
      service apache2 start
