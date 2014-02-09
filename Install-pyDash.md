@@ -42,6 +42,7 @@ Run:
      cd pydash
      sudo pip install -r requirements.txt
      sudo ./manage.py syncdb
+     cd ..
      sudo chown -R apache.apache pydash   - For Centos & Fedora
      sudo chown -R www-data.www-data pydash   - For Ubuntu & Debian & Raspbian
 
