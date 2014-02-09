@@ -39,11 +39,11 @@ Run:
 
      cd /var/www
      sudo git clone https://github.com/k3oni/pydash
-     sudo chown -R apache.apache pydash   - For Centos & Fedora
-     sudo chown -R www-data.www-data pydash   - For Ubuntu & Debian & Raspbian
      cd pydash
      sudo pip install -r requirements.txt
      sudo ./manage.py syncdb
+     sudo chown -R apache.apache pydash   - For Centos & Fedora
+     sudo chown -R www-data.www-data pydash   - For Ubuntu & Debian & Raspbian
 
 Enter the user information, to create your login user:
 
