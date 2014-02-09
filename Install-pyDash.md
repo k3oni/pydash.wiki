@@ -84,7 +84,7 @@ Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
 
 Start the webserver:
 
-     service httpd start
+     sudo service httpd start
 
 ### Debian & Ubuntu & Raspbian
 Add the config `pydash.conf` file under `/etc/apache2/conf.d`:
@@ -114,4 +114,4 @@ Add the config `pydash.conf` file under `/etc/apache2/conf.d`:
 
 Start the webserver
 
-     service apache2 start
+     sudo service apache2 start
