@@ -7,7 +7,7 @@ By default the install will be done using the `Apache` webserver.
 ### Fedora
 Run:
 
-`sudo yum -y install git python-pip httpd`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 ### Centos
 
@@ -17,7 +17,7 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
 
-`sudo yum -y install git python-pip httpd`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 **Centos 5**
 
@@ -25,7 +25,7 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/5/i386/epel-release-5-4.noarch.rpm`
 
-`sudo yum -y install git python-pip httpd`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 ### Debian & Ubuntu & Raspbian
 
