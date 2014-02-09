@@ -27,7 +27,7 @@ Run:
 
 `sudo yum -y install git python-pip httpd`
 
-### Debian & Ubuntu
+### Debian & Ubuntu & Raspbian
 
 Run:
 
@@ -38,12 +38,12 @@ Run:
 Run:
 
      cd /var/www
-     git clone https://github.com/k3oni/pydash
-     chown -R apache.apache pydash   - For Centos & Fedora
-     chown -R www-data.www-data pydash   - For Ubuntu & Debian
+     sudo git clone https://github.com/k3oni/pydash
+     sudo chown -R apache.apache pydash   - For Centos & Fedora
+     sudo chown -R www-data.www-data pydash   - For Ubuntu & Debian & Raspbian
      cd pydash
      sudo pip install -r requirements.txt
-     ./manage.py syncdb
+     sudo ./manage.py syncdb
 
 Enter the user information, to create your login user:
 
@@ -86,7 +86,7 @@ Start the webserver:
 
      service httpd start
 
-### Debian & Ubuntu
+### Debian & Ubuntu & Raspbian
 Add the config `pydash.conf` file under `/etc/apache2/conf.d`:
 
      WSGISocketPrefix /var/run/apache2/wsgi
