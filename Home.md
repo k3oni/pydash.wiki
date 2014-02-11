@@ -6,7 +6,7 @@ The dashboard is built using only Python libraries available in the main Python 
 
 Current dependencies:
 
-    >= Django 1.5.5
+    == Django 1.6.1
 
 ### [Installing pyDash](https://github.com/k3oni/pydash/wiki/Install-pyDash)
 
