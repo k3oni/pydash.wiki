@@ -9,3 +9,5 @@ Current dependencies:
     >= Django 1.5.5
 
 ### [Installing pyDash](https://github.com/k3oni/pydash/wiki/Install-pyDash)
+
+### [pyDash settings](https://github.com/k3oni/pydash/wiki/Settings) 
