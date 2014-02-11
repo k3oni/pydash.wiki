@@ -1,4 +1,4 @@
-The only settings currently available which you can modify are the refresh rates for the different data.
+The only settings currently available which you can modify are the refresh rates for the different data tables.
 There are 3 different refresh settings under `pydash/settings.py` and values are in `miliseconds`:
 
      TIME_JS_REFRESH = 30000 #30 seconds
