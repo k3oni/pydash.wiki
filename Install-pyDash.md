@@ -4,7 +4,7 @@ Decide what webserver you want to use on your server. You can use any webserver 
 For this how to i will be going over the following webservers: `Apache`, `Nginx` and `Django` internal dev server.
 By default the install will be done using the `Apache` webserver.
  
-### Fedora
+### Fedora & Pidora
 Run:
 
 `sudo yum -y install git python-pip httpd mod_wsgi`
@@ -43,7 +43,7 @@ Run:
      sudo pip install -r requirements.txt
      sudo ./manage.py syncdb
      cd ..
-     sudo chown -R apache.apache pydash   - For Centos & Fedora
+     sudo chown -R apache.apache pydash   - For Centos & Fedora & Pidora
      sudo chown -R www-data.www-data pydash   - For Ubuntu & Debian & Raspbian
 
 Enter the user information, to create your login user:
@@ -57,7 +57,7 @@ Enter the user information, to create your login user:
 
 # 3. Setup Apache
 
-### Centos & Fedora
+### Centos & Fedora & Pidora
 Add the config `pydash.conf` file under `/etc/httpd/conf.d/`:
 
      WSGISocketPrefix run/wsgi
