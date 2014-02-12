@@ -35,11 +35,15 @@ Run:
 
 # 2. Setup
 
+Please make sure you change the __SECRET_KEY__, please see https://docs.djangoproject.com/en/dev/ref/settings/ for more details.
+
+
 Run:
 
      cd /var/www
      sudo git clone https://github.com/k3oni/pydash
      cd pydash
+     edit pydash/settings.py and change the SECRET_KEY value
      sudo pip install -r requirements.txt
      sudo ./manage.py syncdb
      cd ..
