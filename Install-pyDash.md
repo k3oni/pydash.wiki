@@ -1,7 +1,5 @@
 # 1. Installation
 
-Decide what webserver you want to use on your server. You can use any webserver that can serve python files.
-For this how to i will be going over the following webservers: `Apache`, `Nginx` and `Django` internal dev server.
 By default the install will be done using the `Apache` webserver.
  
 ### Fedora & Pidora
