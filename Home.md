@@ -8,6 +8,9 @@ Current dependencies:
 
     == Django 1.6.1
 
+Decide what webserver you want to use on your server. You can use any webserver that can serve python(wsgi) files.
+For this how to i will be going over the following webservers: `Apache`, `Nginx` and `Django` internal dev server.
+
 ### [Installing pyDash with Apache](https://github.com/k3oni/pydash/wiki/Install-pyDash)
 
 ### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation---Django-dev-server)
