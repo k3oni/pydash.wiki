@@ -8,6 +8,8 @@ Current dependencies:
 
     == Django 1.6.1
 
-### [Installing pyDash](https://github.com/k3oni/pydash/wiki/Install-pyDash)
+### [Installing pyDash with Apache](https://github.com/k3oni/pydash/wiki/Install-pyDash)
+
+### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation---Django-dev-server)
 
 ### [pyDash settings](https://github.com/k3oni/pydash/wiki/Settings) 
