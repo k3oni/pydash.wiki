@@ -1,6 +1,7 @@
 # 1. Installation
 
 We will install pyDash and run it using Django's internal dev server.
+__This is not recommended for running on external internet facing interfaces/IPs or any type of production like environment__
  
 ### Fedora & Pidora
 Run:
