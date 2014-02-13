@@ -42,7 +42,7 @@ Run:
      cd /home
      sudo git clone https://github.com/k3oni/pydash
      cd pydash
-     edit pydash/settings.py and change the __SECRET_KEY__ value
+     edit pydash/settings.py and change the SECRET_KEY value
      sudo pip install -r requirements.txt
      sudo ./manage.py syncdb
      
