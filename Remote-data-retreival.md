@@ -12,6 +12,7 @@ pyDash has a list of short URLs which you can use to retrieve the specific JSON 
      /info/getusers/ - Online Users
      /info/getips/ - IP Addresses
      /info/gettraffic/ - Internet Traffic
+     /info/getdiskio/ - Disk Reads/Writes
      /info/proc/ - Running Processes
      /info/loadaverage/ - Load Average
 
