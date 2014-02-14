@@ -13,6 +13,7 @@ The tables and the refresh settings are as follows:
      Load Average - TIME_JS_REFRESH
      CPU Usage - TIME_JS_REFRESH
      Traffic Usage - TIME_JS_REFRESH_NET
+     Disk Reads/Writes - TIME_JS_REFRESH_NET
      Uptime - TIME_JS_REFRESH_LONG
      Disk Usage - TIME_JS_REFRESH_LONG
      Online Users - TIME_JS_REFRESH_LONG
