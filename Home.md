@@ -16,3 +16,5 @@ For this how to i will be going over the following webservers: `Apache`, `Nginx`
 ### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation---Django-dev-server)
 
 ### [pyDash settings](https://github.com/k3oni/pydash/wiki/Settings) 
+
+### [pyDash remote data retrieval](https://github.com/k3oni/pydash/wiki/Remote-data-retreival)
