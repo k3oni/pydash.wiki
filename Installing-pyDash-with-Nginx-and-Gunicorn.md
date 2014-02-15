@@ -59,6 +59,7 @@ Enter the user information, to create your login user:
 ###Centos 5&6, Fedora, Pidora
 
 Add the config `pydash.conf` file under `/etc/nginx/conf.d/`:
+
      server {
          listen 80;
 
@@ -83,6 +84,7 @@ Start Gunicorn in the background and Nginx:
 ###Ubuntu, Debian, Raspbian
 
 Add the config lines under `/etc/nginx/sites-enabled/default`:
+
      server {
          listen 80;
 
