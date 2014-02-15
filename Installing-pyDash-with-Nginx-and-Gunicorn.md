@@ -76,6 +76,7 @@ Add the config `pydash.conf` file under `/etc/nginx/conf.d/`:
      }    
 
 Start Gunicorn in the background and Nginx:
+
      cd /var/www/pydash/pydash
      guncorn wsgi &
      service nginx start
@@ -101,6 +102,7 @@ Add the config lines under `/etc/nginx/sites-enabled/default`:
      }    
 
 Start Gunicorn in the background and Nginx:
+
      cd /var/www/pydash/pydash
      guncorn wsgi &
      service nginx start
