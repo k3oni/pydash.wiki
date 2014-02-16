@@ -13,7 +13,7 @@ For this how to i will be going over the following webservers: `Apache`, `Nginx`
 
 ### [Installing pyDash with Apache](https://github.com/k3oni/pydash/wiki/Install-pyDash)
 
-### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation---Django-dev-server)
+### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation-using-Django-dev-server)
 
 ### [Installing pyDash with Nginx and Gunicorn](https://github.com/k3oni/pydash/wiki/Installing-pyDash-with-Nginx-and-Gunicorn)
 
