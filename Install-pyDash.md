@@ -5,7 +5,7 @@ By default the install will be done using the `Apache` webserver.
 ### Fedora & Pidora
 Run:
 
-`sudo yum -y install git python-pip python-virtualenv httpd mod_wsgi`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 ### Centos
 
@@ -15,7 +15,7 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv httpd mod_wsgi`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 **Centos 5**
 
@@ -23,13 +23,13 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/5/i386/epel-release-5-4.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv httpd mod_wsgi`
+`sudo yum -y install git python-pip httpd mod_wsgi`
 
 ### Debian & Ubuntu & Raspbian
 
 Run:
 
-`sudo apt-get install git python-pip python-virtualenv apache2 libapache2-mod-wsgi`
+`sudo apt-get install git python-pip apache2 libapache2-mod-wsgi`
 
 # 2. Setup
 
@@ -39,7 +39,6 @@ Please make sure you change the __SECRET_KEY__, please see https://docs.djangopr
 Run:
 
     cd /var/www
-    virtualenv env
     sudo git clone https://github.com/k3oni/pydash
     cd pydash
     edit pydash/settings.py and change the SECRET_KEY value
