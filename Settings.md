@@ -9,12 +9,13 @@ You can modify any of the values to whatever you would like the new refresh rate
 
 The tables and the refresh settings are as follows:
      
-     Memory Usage - TIME_JS_REFRESH
-     Load Average - TIME_JS_REFRESH
-     CPU Usage - TIME_JS_REFRESH
-     Traffic Usage - TIME_JS_REFRESH_NET
-     Disk Reads/Writes - TIME_JS_REFRESH_NET
-     Uptime - TIME_JS_REFRESH_LONG
-     Disk Usage - TIME_JS_REFRESH_LONG
-     Online Users - TIME_JS_REFRESH_LONG
-     Processes - TIME_JS_REFRESH_LONG
+    Memory Usage - TIME_JS_REFRESH
+    Load Average - TIME_JS_REFRESH
+    CPU Usage - TIME_JS_REFRESH
+    Traffic Usage - TIME_JS_REFRESH_NET
+    Disk Reads/Writes - TIME_JS_REFRESH_NET
+    Uptime - TIME_JS_REFRESH_LONG
+    Disk Usage - TIME_JS_REFRESH_LONG
+    Online Users - TIME_JS_REFRESH_LONG
+    Processes - TIME_JS_REFRESH_LONG
+    Netstat - TIME_JS_REFRESH_LONG
