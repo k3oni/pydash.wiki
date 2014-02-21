@@ -5,7 +5,7 @@ We will install pyDash and run it using Nginx and Gunicorn. There are other ways
 ### Fedora & Pidora
 Run:
 
-`sudo yum -y install git python-pip python-virtualenv nginx`
+`sudo yum -y install git python-pip nginx`
 
 ### Centos
 
@@ -15,7 +15,7 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv nginx`
+`sudo yum -y install git python-pip nginx`
 
 **Centos 5**
 
@@ -23,13 +23,13 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/5/i386/epel-release-5-4.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv nginx`
+`sudo yum -y install git python-pip nginx`
 
 ### Debian & Ubuntu & Raspbian
 
 Run:
 
-`sudo apt-get install git python-pip python-virtualenv nginx`
+`sudo apt-get install git python-pip nginx`
 
 # 2. Setup
 
@@ -39,7 +39,6 @@ Please make sure you change the __SECRET_KEY__, please see https://docs.djangopr
 Run:
 
     cd /home
-    virtualenv env
     sudo git clone https://github.com/k3oni/pydash
     cd pydash
     edit pydash/settings.py and change the SECRET_KEY value
