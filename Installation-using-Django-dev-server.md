@@ -40,7 +40,7 @@ Please make sure you change the __SECRET_KEY__, please see https://docs.djangopr
 Run:
 
     cd /home
-    virtualenv env
+    virtualenv pydash
     sudo git clone https://github.com/k3oni/pydash
     cd pydash
     edit pydash/settings.py and change the SECRET_KEY value
