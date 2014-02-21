@@ -6,6 +6,11 @@ Data is being returned in JSON format and can be easy retrieved and stored as lo
 pyDash has a list of short URLs which you can use to retrieve the specific JSON datasets/lists. The URLs are as follows:
 
     /info/uptime/ - Uptime
+    /info/platform/hostname/ - Hostname
+    /info/platform/osname/ - OS Name
+    /info/platform/kernel/ - Kernel
+    /info/getcpus/cpucount/ - Number of CPU cores
+    /info/getcpus/cputype/ - Type/Name of CPU
     /info/memory/ - Memory Usage
     /info/cpuusage/ - CPU Usage in percentage(%), free and used
     /info/getdisk/ - Disk Usage
