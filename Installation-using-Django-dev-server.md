@@ -6,7 +6,7 @@ __This is not recommended for running on external internet facing interfaces/IPs
 ### Fedora & Pidora
 Run:
 
-`sudo yum -y install git python-pip python-virtualenv`
+`sudo yum -y install git python-pip`
 
 ### Centos
 
@@ -16,7 +16,7 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/6/i386/epel-release-6-8.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv`
+`sudo yum -y install git python-pip`
 
 **Centos 5**
 
@@ -24,13 +24,13 @@ Run:
 
 `sudo yum -y install http://dl.fedoraproject.org/pub/epel/5/i386/epel-release-5-4.noarch.rpm`
 
-`sudo yum -y install git python-pip python-virtualenv`
+`sudo yum -y install git python-pip`
 
 ### Debian & Ubuntu & Raspbian
 
 Run:
 
-`sudo apt-get install git python-pip python-virtualenv`
+`sudo apt-get install git python-pip`
 
 # 2. Setup
 
@@ -40,7 +40,6 @@ Please make sure you change the __SECRET_KEY__, please see https://docs.djangopr
 Run:
 
     cd /home
-    virtualenv pydash
     sudo git clone https://github.com/k3oni/pydash
     cd pydash
     edit pydash/settings.py and change the SECRET_KEY value
