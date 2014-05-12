@@ -90,7 +90,7 @@ Start the webserver:
      sudo service httpd start
 
 ### Debian & Ubuntu & Raspbian
-Add the config `pydash.conf` file under `/etc/apache2/conf.d`:
+Add the config `pydash.conf` file under `/etc/apache2/conf.d` or `/etc/apache2/sites-enabled`:
 
      WSGISocketPrefix /var/run/apache2/wsgi
        <VirtualHost *:80>
