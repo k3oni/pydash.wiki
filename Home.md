@@ -13,6 +13,8 @@ Current dependencies:
 Decide what webserver you want to use on your server. You can use any webserver that can serve python(wsgi) files.
 For this how to i will be going over the following webservers: `Apache`, `Nginx` and `Django` internal dev server.
 
+**If you are using `Python 3.x` you can edit the `requirements.txt` file and set the `django` version to the latest(currently `1.7.1`).**
+
 ### [Installing pyDash with Apache](https://github.com/k3oni/pydash/wiki/Install-pyDash)
 
 ### [Installing pyDash with Django's dev server](https://github.com/k3oni/pydash/wiki/Installation-using-Django-dev-server)
