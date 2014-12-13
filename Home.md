@@ -6,8 +6,9 @@ The dashboard is built using only Python libraries available in the main Python 
 
 Current dependencies:
 
-    == Django 1.6.1
-    == Python 2.x
+    >= Django 1.5
+    >= Python 2.x
+    >= Python 3.x
 
 Decide what webserver you want to use on your server. You can use any webserver that can serve python(wsgi) files.
 For this how to i will be going over the following webservers: `Apache`, `Nginx` and `Django` internal dev server.
