@@ -56,7 +56,7 @@ Enter the user information, to create your login user:
 
 # 3. Add Nginx configuration
 
-###Centos 5&6, Fedora, Pidora
+### Centos 5&6, Fedora, Pidora
 
 Add the config `pydash.conf` file under `/etc/nginx/conf.d/`:
 
@@ -82,7 +82,7 @@ Start Gunicorn in the background and Nginx:
      service nginx start
 
 
-###Ubuntu, Debian, Raspbian
+### Ubuntu, Debian, Raspbian
 
 Add the config lines under `/etc/nginx/sites-enabled/default`. If pyDash is the only web application you want to run you can delete all the lines in the `default` file and add only the following:
 
